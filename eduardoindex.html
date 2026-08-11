@@ -2,41 +2,88 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>eduardo</title>
-    <style>
-        header{
-            background-color: #ACC8E5;
-            color: #112A46;
-            text-align: center;
-            max-width: 800px;
-            margin: 0 auto;
-            padding:1px;
-        
-           
-        }
-
-        main{
-            background-color: #ACC8E5;
-            color: #112A46;
-            text-align: center;
-            max-width: 800px;
-            margin:0 auto;
-            padding:1px;
-           
-        }
-
-    </style>
+    <meta name="assassin's creed black flag resynced" content="width=device-width, initial-scale=1.0">
+    <title>assassin's creed black flag resynced</title>
+   <style>
+            header{
+                background-color:#5c5855;
+                color: #dbcece;
+                text-align: center;
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 1px;
+                border: 3px solid #4d4644;
+            }
+            main{
+                background-color:#797272;
+                color: #060007;
+                text-align: center;
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 1px;
+               
+                border: 3px solid #0a0a0a;
+            }
+            img{
+                width: 200px;
+                height: 300px;
+            }
+            .artigo-autor{
+                font-weight: bold;
+            }
+        </style>
 </head>
 <body>
     <header>
-        <h1>eduardo</h1><br>
+        <h1>assassin's creed black flag resynced</h1><br>
     </header>  
     <main>
-    <h2>Hazmob FPS</h2><br>
-    <a href="https://hazmobfps.io/">faça download do jogo </a><br>
+    <h2>assassin's creed </h2><br>
+    <a href="https://store.steampowered.com/app/3751950/Assassins_Creed_Black_Flag_Resynced/">faça download do jogo </a><br>
     <img src="eduardo.jpeg" alt="inageme do jogo">
     </main>
-    
-</body>
-</html>
+
+        <!-- Vamos construir o conteúdo da página -->
+        <header>
+        <h1 >eduardo</h1>
+        <p>assassin's creed black flag resynced</p>
+        </header>
+        <main>
+           <div>
+            <h2>Post de entrada</h2>
+            <p class="artigo-autor">eduardo</p><br>
+            <ol>
+            <li>
+            <p>Aqui vou compartilhar do jogo</p><br>
+            </li>
+            <li>
+            <p>Encontre aqui, também, posts sober as curiosidades do jogo</p><br>
+            </li>
+            </ol>
+            </div>
+           
+            <div>
+            <h3>Área de apresentação</h3><br>
+            <ul>
+            <li>
+            <a href="https://store.steampowered.com/app/3751950/Assassins_Creed_Black_Flag_Resynced/">faça download do jogo </a><br>
+           
+            </li>
+            <li>
+            <img src="img2.jpeg" alt="Autora: eduardo">
+            </li>
+            <button>🥇​ <span> 0</span>​ </button>
+            </ul>
+            </div>
+        </main>
+    </body>
+    <script>
+        const botao = document.querySelector("button");
+        botao.addEventListener("click", botaoClicado);
+
+        function botaoClicado(){
+            console.log("Fui clicado!");
+            let texto = botao.querySelector("span");
+            texto.textContent++;
+        }
+    </script>
